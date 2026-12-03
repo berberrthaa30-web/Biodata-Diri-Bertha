@@ -1,0 +1,342 @@
+* { box-sizing: border-box;}
+
+body {margin: 0;font-family: 'Quicksand', sans-serif;background-color: #FFF9FB;color: #4A4E69;line-height: 1.6;}
+
+.header {
+    background-image: linear-gradient(135deg, #FFD6E0, #E2ECE9, #D8E2DC);
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.header h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 36px;
+    color: #5E548E;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.8);
+    letter-spacing: 1px;
+}
+
+.header p {
+    font-size: 16px;
+    font-weight: 600;
+    color: #6D6875;
+    margin: 0;
+}
+
+ul.navbar {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+    background-color: #B8C0FF;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+ul.navbar::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+ul.navbar li {
+    float: left;
+}
+
+ul.navbar li a, .dropbtn {
+    display: inline-block;
+    color: #2B2D42;
+    font-weight: 700;
+    text-align: center;
+    padding: 14px 18px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+ul.navbar li a:hover, .dropdown:hover .dropbtn {
+    background-color: #9381FF;
+    color: white;
+}
+
+ul.navbar li a.active {
+    background-color: #FFAFCC;
+    color: #2B2D42;
+}
+
+li.dropdown {
+    display: inline-block;
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #F8EDEB;
+    min-width: 170px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1);
+    border-radius: 0 0 10px 10px;
+    z-index: 101;
+}
+
+.dropdown-content a {
+    color: #4A4E69;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #FCD5CE;
+    color: #2B2D42;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.row {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.column {
+    float: left;
+    padding: 12px;
+}
+
+.column.side {
+    width: 25%;
+}
+
+.column.middle {
+    width: 50%;
+}
+
+.row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border-radius: 20px;
+    box-shadow: 0 6px 15px rgba(184, 192, 255, 0.25);
+    border: 2px solid #F3E8EE;
+}
+
+.card h2 {
+    font-family: 'Fredoka', sans-serif;
+    color: #5E548E;
+    text-align: center;
+    margin-top: 0;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-decoration-color: #FFAFCC;
+}
+
+.card h3 {
+    font-family: 'Fredoka', sans-serif;
+    color: #6D597A;
+    margin-bottom: 10px;
+}
+
+.foto-profil {
+    display: block;
+    margin: 15px auto;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #FFAFCC;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.foto-profil:hover {
+    transform: scale(1.08) rotate(3deg);
+}
+
+.nama-panggilan {
+    text-align: center;
+    font-weight: 700;
+    color: #5E548E;
+}
+
+.garis-pastel {
+    border: 0;
+    height: 2px;
+    background: #FCD5CE;
+    margin: 20px 0;
+}
+
+.motto-box {
+    background-color: #E2ECE9;
+    padding: 15px;
+    margin: 0;
+    border-left: 5px solid #80ED99;
+    border-radius: 10px;
+    font-style: italic;
+    font-weight: 600;
+    text-align: center;
+}
+
+.tabel-biodata {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tabel-biodata th, .tabel-biodata td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #F3E8EE;
+}
+
+.tabel-biodata th {
+    background-color: #CDB4DB;
+    color: #2B2D42;
+    font-family: 'Fredoka', sans-serif;
+}
+
+.tabel-biodata tr:nth-child(even) {
+    background-color: #FCF6BD;
+}
+
+.tabel-biodata tr:hover {
+    background-color: #FFD6E0;
+    transition: background-color 0.2s ease;
+}
+
+a.link-email:link {
+    color: #5E548E;
+    text-decoration: none;
+    font-weight: 700;
+    background-color: #E2ECE9;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+
+a.link-email:hover {
+    background-color: #FFAFCC;
+    color: #2B2D42;
+    text-decoration: underline;
+}
+
+.list-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.list-box {
+    flex: 1;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.pastel-pink {
+    background-color: #FFE5EC;
+}
+
+.pastel-mint {
+    background-color: #E2ECE9;
+}
+
+ul.list-hobi {
+    list-style-type: circle;
+    padding-left: 20px;
+    margin: 0;
+}
+
+ol.list-makanan {
+    list-style-type: decimal;
+    padding-left: 20px;
+    margin: 0;
+}
+
+ul.list-hobi li, ol.list-makanan li {
+    padding: 4px 0;
+    font-weight: 600;
+}
+
+.kesan-pesan {
+    background-color: #F8EDEB;
+    padding: 15px 20px;
+    border-radius: 15px;
+}
+
+.kesan-pesan p {
+    text-indent: 25px;
+    text-align: justify;
+    margin: 8px 0;
+}
+
+.petunjuk {
+    font-size: 13px;
+    text-align: center;
+    color: #8D99AE;
+    margin-top: -5px;
+}
+
+div.polaroid {
+    width: 100%;
+    background-color: #FFFDFD;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 18px;
+    border: 2px solid #FCD5CE;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+div.polaroid:hover {
+    transform: translateY(-5px) rotate(-2deg);
+    box-shadow: 0 8px 18px rgba(255, 175, 204, 0.5);
+}
+
+div.polaroid img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+div.container-polaroid {
+    text-align: center;
+    padding: 8px 10px;
+    background-color: #FFF1F5;
+}
+
+div.container-polaroid p {
+    margin: 0;
+    font-weight: 700;
+    font-size: 14px;
+    color: #5E548E;
+}
+
+.footer {
+    background-color: #CDB4DB;
+    color: #2B2D42;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+@media screen and (max-width: 800px) {
+    .column.side, .column.middle {
+        width: 100%;
+    }
+    .list-container {
+        flex-direction: column;
+    }
+}

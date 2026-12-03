@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri Bertha</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Menghubungkan External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>Selamat Datang di Web Pertama Saya ✨</h1>
+        <p>Mengenal lebih dekat tentang aku lewat profil, hobi, dan cerita keseharianku</p>
+    </div>
+
+    <!-- Navigation Bar & Dropdown -->
+    <ul class="navbar">
+        <li><a class="active" href="#biodata">Biodata</a></li>
+        <li><a href="#favorit">Hobi & Favorit</a></li>
+        <li class="dropdown">
+            <a href="javascript:void(0)" class="dropbtn">Galeri & Motto ▼</a>
+            <div class="dropdown-content">
+                <a href="#galeri">Galeri Foto</a>
+                <a href="#motto">Motto Hidup</a>
+                <a href="#kesan">Kesan & Pesan</a>
+            </div>
+        </li>
+        <li style="float:right"><a href="mailto:emailkamu@example.com">Kirim Email ✉️</a></li>
+    </ul>
+
+    <!-- Layout 3 Kolom -->
+    <div class="row">
+        
+        <!-- Kolom Kiri: Foto Profil & Motto -->
+        <div class="column side">
+            <div class="card">
+                <h2>Foto Profil</h2>
+                <img src="foto_saya.jpg.jpeg" alt="Foto Profil Saya" class="foto-profil">
+                <p class="Bertha">Halo, Teman-teman semuaa! 👋</p>
+                
+                <hr class="garis-pastel">
+                
+                <h3 id="motto">Motto Hidup</h3>
+                <blockquote class="motto-box">
+                    "Jalani semua rintangan di hidup mu dengan doa dan senyum selalu."
+                </blockquote>
+            </div>
+        </div>
+
+        <!-- Kolom Tengah: Tabel Biodata & Kesan Pesan -->
+        <div class="column middle" id="biodata">
+            <div class="card">
+                <h2>BIODATA DIRI</h2>
+                <div style="overflow-x: auto;">
+                    <table class="tabel-biodata">
+                        <tr>
+                            <th>Data Diri</th>
+                            <th>Keterangan</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Nama Lengkap</strong></td>
+                            <td>Yoanita Bertha Putri Marsha</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tempat, Tanggal Lahir</strong></td>
+                            <td>Klaten, 8 Maret 2010</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Alamat</strong></td>
+                            <td>Sabrangkali 009/005 Tangkisan Pos, Jogonalan, Klaten, Jawa Tengah</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Email</strong></td>
+                            <td><a href="mailto:namakamu@email.com" class="link-email">berberrthaa30@gmail.com</a></td>
+                        </tr>
+                    </table>
+                </div>
+
+                <!-- List Hobi & Makanan Kesukaan -->
+                <div class="list-container" id="favorit">
+                    <div class="list-box pastel-pink">
+                        <h3>🎨 Hobi Saya</h3>
+                        <ul class="list-hobi">
+                            <li>Menggambar & Melukis</li>
+                            <li>Membaca Novel Fiksi</li>
+                            <li>Mendengarkan Musik</li>
+                            <li>Fotografi Pemandangan yang adaa</li>
+                        </ul>
+                    </div>
+
+                    <div class="list-box pastel-mint">
+                        <h3>🍜 Makanan Kesukaan</h3>
+                        <ol class="list-makanan">
+                            <li>Nasi Goreng</li>
+                            <li>Ayam Goreng</li>
+                            <li>Mie Ayam Bakso</li>
+                            <li>Es Coklat</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- Kesan dan Pesan -->
+                <div class="kesan-pesan" id="kesan">
+                    <h3>💌 Kesan dan Pesan</h3>
+                    <p>
+                        <strong>Kesan:</strong>Saya terkesan ketika dapat belajar dan menghasilkan atau membuat website mengenai diri saya sendiri.
+                    </p>
+                    <p>
+                        <strong>Pesan:</strong>Saya berharap ilmu yang di dapatkan dari membuat website ini dapat digunakan lebih berkembang lagi di masa depan nantinya.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kolom Kanan: Galeri Foto Polaroid -->
+        <div class="column side" id="galeri">
+            <div class="card">
+                <h2>Galeri Foto 📸</h2>
+                <p class="petunjuk">Arahkan kursor ke foto untuk melihat efek animasi!</p>
+                
+                <div class="polaroid">
+                    <img src="foto1.jpg.jpeg" alt="Momen Liburan">
+                    <div class="container-polaroid">
+                        <p>Jalan-jalan Sore 🌅</p>
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <img src="foto2.jpg.jpeg" alt="Makanan Favorit">
+                    <div class="container-polaroid">
+                        <p>Jajan Favorit 🍰</p>
+                    </div>
+                </div>
+
+                <div class="polaroid">
+                    <img src="foto3.jpg.jpeg" alt="Hobi">
+                    <div class="container-polaroid">
+                        <p>Waktu Luang 📚</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>Tugas Project Informatika XI-D SMA STELLA DUCE 2 YK • 2026</p>
+    </div>
+
+</body>
+</html>
